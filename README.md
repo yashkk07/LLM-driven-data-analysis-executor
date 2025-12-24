@@ -33,6 +33,10 @@ streamlit run app.py
 ```
 Then upload a CSV and enter your analysis prompt (e.g., "Show total sales per region as a bar chart").
 
+## Live Demo
+- Try it in the browser: https://llm-data-analysis-executor.streamlit.app/
+- The repository includes a sample sales file [data.csv](data.csv) you can upload for quick trials.
+
 ## How it Works
 - `app.py`: Streamlit UI for upload, preview, LLM invocation, and result display.
 - `prompt.py`: Builds the LLM prompt using the uploaded file path and schema.
